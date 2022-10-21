@@ -11,3 +11,7 @@
 ![This is a photo](https://github.com/diemnguyenQA/Documentation/blob/main/Untitled%20(6).png)
 
 [ntngocanh22022000@gmail.com](mailto:ntngocanh22022000@gmail.com)
+
+# Table of Contents
+1. [Title of my document](#Title-of-my-document)
+2. [Sub-title](##Sub-title)
