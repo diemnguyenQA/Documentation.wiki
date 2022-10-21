@@ -14,4 +14,4 @@
 
 # Table of Contents
 1. [Title of my document](#Title-of-my-document)
-2. [Sub-title](##Sub-title)
+2. [Sub-title](#Sub-title)
