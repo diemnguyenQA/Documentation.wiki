@@ -75,3 +75,5 @@ _In this section provide a brief summary of the reference information plan to pr
 
 _Choose an appropriate heading for your reference information, then list it. Often the table format fits nice for reference information._
 
+![This is a photo](https://github.com/diemnguyenQA/Documentation/blob/main/04118_friolero_3840x2160.jpg)
+[ntngocanh22022000@gmail.com](mailto:ntngocanh22022000@gmail.com)
